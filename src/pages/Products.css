@@ -1,0 +1,36 @@
+.products-page {
+  min-height: 100vh;
+}
+
+.products-content {
+  padding: 24px 20px 60px;
+}
+
+.products-count {
+  font-size: 14px;
+  color: var(--gray-600);
+  margin-bottom: 24px;
+}
+
+.products-count strong {
+  color: var(--primary);
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: var(--gray-500);
+  gap: 12px;
+}
+
+.empty-state h3 {
+  font-size: 20px;
+  color: var(--gray-700);
+}
+
+.empty-state p {
+  font-size: 14px;
+}
